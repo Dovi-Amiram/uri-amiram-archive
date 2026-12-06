@@ -1,0 +1,26 @@
+{
+  "id": "facebook-4568386440046590",
+  "source": "facebook",
+  "category": "palindrome",
+  "author": "אורי עמירם",
+  "title": null,
+  "content": "טרול מבהיל, מוסלמי של הַבַּר, תומך בכמות רבה לשים לַסוֹמֶלְיֶה בַּמָּלוֹרְט",
+  "postedAt": "2026-12-03T20:39:17Z",
+  "sourceUrl": "https://www.facebook.com/groups/1435021850049747/posts/4568386440046590/",
+  "sourceId": "4568386440046590",
+  "scrapedAt": "2026-12-06T09:54:17Z",
+  "createdAt": "2026-12-06T09:54:17Z",
+  "updatedAt": "2026-12-06T09:54:17Z",
+  "attachments": [
+    {
+      "type": "image",
+      "path": "attachments/facebook/4568386440046590-10165934032119625.jpg",
+      "width": 526,
+      "height": 701,
+      "alt": "May be an image of text",
+      "sourceId": "10165934032119625",
+      "order": 1
+    }
+  ],
+  "likes": 3
+}
